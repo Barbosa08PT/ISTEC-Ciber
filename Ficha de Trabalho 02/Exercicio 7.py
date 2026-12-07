@@ -4,4 +4,4 @@ if numpar:
    print("O numero é par")
 
 else:
- print("O numero é impar")
+   print("O numero é impar")
