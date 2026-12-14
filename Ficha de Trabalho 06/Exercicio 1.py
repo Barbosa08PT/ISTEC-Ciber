@@ -1,9 +1,10 @@
-nome = int(input("Qual o seu nome? "))
-idade = int(input("Qual a sua idade? "))
-cidade = int(input("Onde mora? "))
+nome = input("Qual o seu nome? ",)
+idade = input("Qual a sua idade? ")
+cidade = input("Onde mora? ")
 
-dicionario = {"Nome:": nome
-              "Idade:": idade
-              "Cidade:": cidade
+dicionario = {
+    "Nome:": nome,
+    "Idade:": idade,
+    "Cidade:": cidade
 }
 print(dicionario)
